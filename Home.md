@@ -1,7 +1,6 @@
-# Welcome to Supplies Tracker
-## Home
+# What is Supplies Tracker ? 
 
-<a href="https://ibb.co/ncswrw"><img src="https://image.ibb.co/gxMZdb/untitled.png" alt="untitled" border="60"></a>
+![](http://cutmypic.com/uploads/title14657817.png)
 
 
 
