@@ -1,3 +1,3 @@
 * Home
-*Getting Started
+* Getting Started
 * How to use 
