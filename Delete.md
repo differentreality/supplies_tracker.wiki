@@ -1,0 +1,1 @@
+Delete is commited by pressing X, the last button in actions.It deletes a space, storage or item. When deleting a space all including objects (storages,items) are also deleting. When deleting a storage all including items are also deleted. If someone wants to delete an item then this item is also deleted from every storage it was included in.
