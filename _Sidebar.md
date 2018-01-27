@@ -7,7 +7,7 @@
   * [Create a new Item](https://github.com/differentreality/supplies_tracker/wiki/Create-a-new-Item)
   * [Show Spaces, Storages, Items](https://github.com/differentreality/supplies_tracker/wiki/Show-Spaces,-Storages,-Items)
   * [Update](https://github.com/differentreality/supplies_tracker/wiki/Update)
-  * Delete
+  * [Delete](https://github.com/differentreality/supplies_tracker/wiki/Delete)
   * Pick an Item from Storage 
 * How it Works
   * Design of Database 
