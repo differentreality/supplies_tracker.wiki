@@ -1,4 +1,15 @@
 * Home
 * Getting Started
-* How it Works 
+* How to Use
+  * Create a Space
+  * Add a Storage
+  * Add existing Item to Storage 
+  * Create a new Item 
+  * Show Spaces, Storages, Items 
+  * Update
+  * Delete
+  * Pick an Item from Storage 
+* How it Works
+  * Design of Database 
+  * Views
 * Contribution
