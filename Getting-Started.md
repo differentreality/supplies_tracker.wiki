@@ -1,0 +1,2 @@
+Sign Up is required for creating your own Spaces, Storages, Items. A user can create, update or delete everything he owns. 
+Anonymous navigation provides the ability to subtract an item from an existing Storage. Only view of created Spaces, Storages, Items is permitted for an anonymous user just as item pick for his needs. 
