@@ -4,7 +4,7 @@
   * [Create a Space](https://github.com/differentreality/supplies_tracker/wiki/Create-a-Space)
   * [Add a Storage](https://github.com/differentreality/supplies_tracker/wiki/Add-a-Storage)
   * [Add existing Item to Storage](https://github.com/differentreality/supplies_tracker/wiki/Add-existing-Item-to-Storage)
-  * Create a new Item 
+  * [Create a new Item](https://github.com/differentreality/supplies_tracker/wiki/Create-a-new-Item)
   * Show Spaces, Storages, Items 
   * Update
   * Delete
