@@ -1,5 +1,5 @@
-* Home
-* Getting Started
+* [Home](https://github.com/differentreality/supplies_tracker/wiki)
+* [Getting Started](https://github.com/differentreality/supplies_tracker/wiki/Getting-Started)
 * How to Use
   * Create a Space
   * Add a Storage
