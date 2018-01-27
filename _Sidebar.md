@@ -1,7 +1,7 @@
 * [Home](https://github.com/differentreality/supplies_tracker/wiki)
 * [Getting Started](https://github.com/differentreality/supplies_tracker/wiki/Getting-Started)
 * How to Use
-  * Create a Space
+  * [Create a Space](https://github.com/differentreality/supplies_tracker/wiki/Create-a-Space)
   * Add a Storage
   * Add existing Item to Storage 
   * Create a new Item 
