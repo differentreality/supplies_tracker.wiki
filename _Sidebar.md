@@ -12,4 +12,4 @@
 * How it Works
   * [Design of Database](https://github.com/differentreality/supplies_tracker/wiki/Design-of-Database)
   * [Views](https://github.com/differentreality/supplies_tracker/wiki/Views)
-* Contribution
+* [Contribution](https://github.com/differentreality/supplies_tracker/wiki/Contribution)
