@@ -10,6 +10,6 @@
   * [Delete](https://github.com/differentreality/supplies_tracker/wiki/Delete)
   * [Pick an Item from Storage](https://github.com/differentreality/supplies_tracker/wiki/Pick-an-Item-from-Storage)
 * How it Works
-  * Design of Database 
+  * [Design of Database](https://github.com/differentreality/supplies_tracker/wiki/Design-of-Database)
   * Views
 * Contribution
